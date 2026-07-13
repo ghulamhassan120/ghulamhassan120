@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Hi, I'm Ghulam Hassan
 
-<!--
-**ghulamhassan120/ghulamhassan120** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Software Developer  
+💻 Passionate about coding and technology    
+🌍 From Pakistan  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 🌱 Currently learning Web Development
+- 💡 Interested in Software Development
+- 🚀 Love building projects
+- 🎯 Goal: Become a Professional Developer
+
+---
+
+## 🛠️ Tech Stack
+- HTML
+- CSS
+- JavaScript (Learning)
+- Git
+- GitHub
+
+---
+
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ghulamhassan190&show_icons=true&theme=tokyonight" width="49%"/>
+  <img src="https://streak-stats.demolab.com?user=ghulamhassan190&theme=tokyonight" width="49%" />
+</p>
+
+## 📈 Activity Graph
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ghulamhassan190&theme=tokyo-night)
+
+---
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ghulamhassan190&theme=tokyonight" width="40%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ghulamhassan190&theme=tokyonight"  width="55%"/>
+</p>
+
+
+## 📫 Contact Me
+Email: ghulamhassan.dev6@gmail.com
+
+---
+
+⭐ "Keep learning, keep building."
