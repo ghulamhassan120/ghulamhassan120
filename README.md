@@ -1,49 +1,24 @@
-# 👋 Hi, I'm Ghulam Hassan
+# Hi, I'm Ghulam Hassan
 
-🚀 Aspiring Software Developer  
-💻 Passionate about coding and technology    
-🌍 From Pakistan  
+Full Stack Developer from Karachi, Pakistan.
 
----
+I build web and mobile applications with React, Next.js, Node.js, MongoDB, and React Native.
 
-## 👨‍💻 About Me
-- 🌱 Currently learning Web Development
-- 💡 Interested in Software Development
-- 🚀 Love building projects
-- 🎯 Goal: Become a Professional Developer
+## Live Projects
 
----
+- **PakForces** — [pakforces.vercel.app](https://pakforces.vercel.app)
+- **E-Commerce** — [github.com/ghulamhassan120/E-Commerce-Website](https://github.com/ghulamhassan120/E-Commerce-Website)
 
-## 🛠️ Tech Stack
-- HTML
-- CSS
-- JavaScript (Learning)
-- Git
-- GitHub
+## Tech Stack
 
----
+- React
+- Next.js
+- Node.js
+- MongoDB
+- React Native
 
+## Connect
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ghulamhassan190&show_icons=true&theme=tokyonight" width="49%"/>
-  <img src="https://streak-stats.demolab.com?user=ghulamhassan190&theme=tokyonight" width="49%" />
-</p>
-
-## 📈 Activity Graph
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ghulamhassan190&theme=tokyo-night)
-
----
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ghulamhassan190&theme=tokyonight" width="40%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ghulamhassan190&theme=tokyonight"  width="55%"/>
-</p>
-
-
-## 📫 Contact Me
-Email: ghulamhassan.dev6@gmail.com
-
----
-
-⭐ "Keep learning, keep building."
+- Portfolio: [ghulamhassan.vercel.app](https://ghulamhassan.vercel.app)
+- Email: [ghulamhassan.dev6@gmail.com](mailto:ghulamhassan.dev6@gmail.com)
+- Location: Karachi, Pakistan
